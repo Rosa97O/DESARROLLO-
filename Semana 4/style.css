@@ -1,0 +1,260 @@
+
+/* ESTILOS GENERALES */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff5f8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #493740;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    background: linear-gradient(135deg, #74304f, #b95d85);
+    color: white;
+}
+
+.encabezado h1 {
+    font-family: Georgia, serif;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.encabezado p {
+    font-size: 1.2rem;
+}
+
+.encabezado h3 {
+    font-size: 1rem;
+    color: #ffe4b5;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+
+.menu {
+    background-color: #63253f;
+}
+
+.navbar-brand {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: white;
+    margin: 0 8px;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #ffd49c;
+}
+
+/* SECCIÓN DE BIENVENIDA */
+
+.bienvenida {
+    background: linear-gradient(135deg, #f8dce7, #fff1e4);
+    border-radius: 18px;
+    border: 1px solid #e8b9ca;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.bienvenida h2 {
+    font-size: 2.3rem;
+    font-family: Georgia, serif;
+    color: #74304f;
+}
+
+/* SECCIONES GENERALES */
+
+.seccion {
+    background-color: white;
+    border-radius: 15px;
+    border: 1px solid #f1d8e2;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-weight: bold;
+    color: #74304f;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #914866;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* IMÁGENES RESPONSIVAS */
+
+.imagen-boutique {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #f5d8e3;
+    transition: transform 0.3s;
+}
+
+.imagen-boutique:hover {
+    transform: scale(1.02);
+}
+
+/* TARJETAS DE PRODUCTOS */
+
+.card {
+    border: 1px solid #eed0dc;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(116, 48, 79, 0.18);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #74304f;
+}
+
+.card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card-body .btn {
+    margin-top: auto;
+}
+
+/* BOTONES PERSONALIZADOS */
+
+.btn-boutique {
+    background-color: #914866;
+    color: white;
+    border: 1px solid #914866;
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-boutique:hover {
+    background-color: #63253f;
+    color: white;
+    border-color: #63253f;
+}
+
+/* FORMULARIO DE CONTACTO */
+
+.formulario {
+    background-color: #fff5f8;
+    border: 1px solid #ebc5d5;
+    border-radius: 12px;
+}
+
+.form-label {
+    font-weight: bold;
+    color: #74304f;
+}
+
+.form-control {
+    border: 1px solid #dcb2c3;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #b95d85;
+    box-shadow: 0 0 5px rgba(185, 93, 133, 0.3);
+}
+
+/* VIDEO RESPONSIVO */
+
+.video-boutique {
+    max-width: 800px;
+    margin: 20px auto;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* INFORMACIÓN ADICIONAL */
+
+.informacion {
+    background-color: #f8dce7;
+    border-radius: 15px;
+    border-left: 5px solid #914866;
+}
+
+/* PIE DE PÁGINA */
+
+.pie-pagina {
+    background-color: #63253f;
+    color: white;
+}
+
+.pie-pagina p {
+    margin-bottom: 5px;
+}
+
+.pie-pagina hr {
+    border-color: #ffd49c;
+}
+
+/* MEDIA QUERY PARA PANTALLAS PEQUEÑAS */
+
+@media (max-width: 768px) {
+
+    .encabezado h1 {
+        font-size: 2rem;
+    }
+
+    .encabezado p {
+        font-size: 1rem;
+    }
+
+    .bienvenida h2 {
+        font-size: 1.7rem;
+    }
+
+    .bienvenida {
+        padding: 25px !important;
+    }
+
+    .seccion {
+        padding: 18px !important;
+    }
+
+    .imagen-boutique {
+        height: 220px;
+    }
+
+    .card-img-top {
+        height: 220px;
+    }
+
+    .navbar .nav-link {
+        text-align: center;
+        padding: 10px;
+    }
+
+    .pie-pagina {
+        font-size: 0.9rem;
+    }
+}
